@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+.vs/
+
+*.db
+*.db-shm
+*.db-wal
+
+.claude/.claude/settings.local.json
