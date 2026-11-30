@@ -2,8 +2,6 @@
 
 API de uma seguradora em **.NET 8**, organizada com **Clean Architecture** e **DDD**. Ela cadastra clientes, emite e cancela apólices de seguro auto, residencial, saúde e vida, calcula o prêmio de cada uma e registra sinistros.
 
-O código está em [`curso_claude_code/openroutercursoclaudecode`](curso_claude_code/openroutercursoclaudecode).
-
 ## O que a API faz
 
 | Método | Rota | O que faz |
@@ -62,7 +60,6 @@ O domínio não depende de nenhuma outra camada: banco de dados e API ficam nas 
 É preciso ter o [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) instalado.
 
 ```bash
-cd curso_claude_code/openroutercursoclaudecode
 dotnet run --project src/Seguradora.Api
 ```
 
@@ -73,7 +70,6 @@ O arquivo `src/Seguradora.Api/Seguradora.Api.http` tem requisições prontas par
 ## Testes
 
 ```bash
-cd curso_claude_code/openroutercursoclaudecode
 dotnet test
 ```
 
